@@ -25,7 +25,7 @@ The application provides control over transcription hardware, precision, caption
 
 ## Screenshot
 
-![Screenshot](<Screenshot 2026-08-18 215305.png>)
+![Whisper Caption Generator](Screenshots/gui.png)
 
 ## How It Works
 
